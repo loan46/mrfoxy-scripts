@@ -1,0 +1,24 @@
+{
+ "essai_maj": {
+  "version": "1.0.3",
+  "nouveautes": "Essai",
+  "fichiers": [
+   {
+    "chemin": "fxmanifest.lua",
+    "taille": 148,
+    "crc": 2276557986
+   },
+   {
+    "chemin": "essai.lua",
+    "taille": 64,
+    "crc": 343152832
+   },
+   {
+    "chemin": "logo.png",
+    "taille": 42428,
+    "crc": 1867606638,
+    "url": "https://raw.githubusercontent.com/loan46/mrfoxy-scripts/main/img/logo.png"
+   }
+  ]
+ }
+}
