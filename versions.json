@@ -29,6 +29,7 @@
   "raven_drogues": {"version": "1.0.1", "nouveautes": "Ajout de la notification de mise a jour"},
   "raven_carplay": {"version": "1.0.1", "nouveautes": "Ajout de la notification de mise a jour"},
   "raven_admin": {"version": "1.0.1", "nouveautes": "Ajout de la notification de mise a jour"},
+  "raven_admin_plus": {"version": "1.0.0", "nouveautes": "Premiere version : ESX, QBCore et Qbox"},
   "raven_loading": {"version": "1.0.2", "nouveautes": "Ajout de la notification de mise a jour"},
   "atm_robbery": {"version": "1.0.1", "nouveautes": "Ajout de la notification de mise a jour"},
   "raven_fourgon": {"version": "1.0.1", "nouveautes": "Ajout de la notification de mise a jour"},
