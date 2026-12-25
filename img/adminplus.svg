@@ -2,7 +2,7 @@
 <defs><radialGradient id="g" cx=".3" cy=".3" r=".9"><stop offset="0" stop-color="#14245c"/><stop offset="1" stop-color="#050914"/></radialGradient></defs>
 <rect x="-80" y="-45" width="1440" height="810" fill="url(#g)"/>
 <text x="70" y="130" font-size="30" fill="#35dcff">NOUVEAU</text>
-<g font-size="96" font-weight="900" letter-spacing="-3"><text x="66" y="235" fill="#f3f7ff">MENU STAFF</text><text x="66" y="335" fill="#35dcff">F10 PLUS</text></g>
+<g font-size="96" letter-spacing="-3"><text x="66" y="235" fill="#f3f7ff">MENU STAFF</text><text x="66" y="335" fill="#35dcff">F10 PLUS</text></g>
 <g fill="#35dcff"><rect x="70" y="385" width="110" height="56" rx="12"/><rect x="196" y="385" width="166" height="56" rx="12"/><rect x="378" y="385" width="126" height="56" rx="12"/></g>
 <g font-size="30" fill="#04121a" text-anchor="middle"><text x="125" y="424">ESX</text><text x="279" y="424">QBCore</text><text x="441" y="424">Qbox</text></g>
 <g font-size="29" fill="#e8eefc"><text x="70" y="510">Tout ton staff dans une fenêtre</text><text x="70" y="560">Droits et couleurs réglés en jeu</text><text x="70" y="610">76 trolls, rez autour de toi</text></g>
