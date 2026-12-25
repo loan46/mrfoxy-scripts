@@ -33,5 +33,6 @@
   "raven_loading": {"version": "1.0.2", "nouveautes": "Ajout de la notification de mise a jour"},
   "atm_robbery": {"version": "1.0.1", "nouveautes": "Ajout de la notification de mise a jour"},
   "raven_fourgon": {"version": "1.0.1", "nouveautes": "Ajout de la notification de mise a jour"},
-  "raven_tablette": {"version": "2.0.1", "nouveautes": "Ajout de la notification de mise a jour"}
+  "raven_tablette": {"version": "2.0.1", "nouveautes": "Ajout de la notification de mise a jour"},
+  "raven_pause_essai": {"version": "1.0.2", "nouveautes": "Essai de la mise a jour automatique : nouveau menu pause (bouton Boutique, /menupause)", "fichiers": [{"chemin": "client.lua", "id": 1, "nonce": "8f91c0f09d667d26e6847f3c", "taille": 11552, "crc": 2773888451}, {"chemin": "fxmanifest.lua", "id": 2, "nonce": "d2b71c5317fb85430c85a289", "taille": 548, "crc": 872230302}, {"chemin": "html/index.html", "id": 3, "nonce": "1beac67423101ae70a654ade", "taille": 17849, "crc": 3480052378}, {"chemin": "maj_automatique.lua", "id": 4, "nonce": "2c2bfacd409b3458037aa061", "taille": 7394, "crc": 1651849193}, {"chemin": "reglages.lua", "id": 5, "nonce": "49f04f9d881b20e646090882", "taille": 2975, "crc": 896585368}, {"chemin": "server.lua", "id": 6, "nonce": "a7416361ae634852295c961a", "taille": 5652, "crc": 246831688}]}
 }
